@@ -36,7 +36,7 @@ React + Vite. No backend, no APIs, no external network requests.
 
 ## Live demo
 
-TODO — add the Vercel link after deploying.
+https://resume-builder-smoky-chi-10.vercel.app
 
 ## Repo
 
